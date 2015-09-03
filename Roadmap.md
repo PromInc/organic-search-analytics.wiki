@@ -1,0 +1,19 @@
+This list is the roadmap of features (in no particular order) that are slated to be added to this tool.
+
+* Automation Tools
+  * Automate the data import functions to happen without user input
+* Bing Webmaster Tools Data
+  * Integrate Bing Webmaster Tools data
+* Enhanced reporting
+  * Graphs, charts, etc.
+  * Export to CSV
+* Report quick links
+  * Allow saving of reports to quick links to get back to common reports
+* SEO Change Tracker
+  * Input SEO changes to a site/domain
+* Site grouping
+  * Ability to identify a group of sites in configuration that can be used for reporting, etc.
+  * Example: A site owner may have multiple versions of a site tracked in Google Search Console - http vs https, www vs non-www, etc.  Group these together to identify that they are the same website.
+* Additional data capture from Google Search Console
+  * Capture other data from Google Search Console
+  * Example: pages reporting, index pages, sitemap information, etc.
