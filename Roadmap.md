@@ -17,3 +17,5 @@ This list is the roadmap of features (in no particular order) that are slated to
 * Additional data capture from Google Search Console
   * Capture other data from Google Search Console
   * Example: pages reporting, index pages, sitemap information, etc.
+* Version checking
+  * Check version and alert if update is avaliable
