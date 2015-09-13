@@ -6,4 +6,5 @@ Welcome to the organic-search-analytics wiki!
 
 ## More Information
 [Upgrading between versions](https://github.com/PromInc/organic-search-analytics/wiki/Upgrading-between-Versions)
+
 [Roadmap](https://github.com/PromInc/organic-search-analytics/wiki/Roadmap)
