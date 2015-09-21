@@ -8,7 +8,7 @@ Welcome to the organic-search-analytics wiki!
 While this program will take a lot of your manual work away from you, it sadly can't install itself...
 * [Installation Instructions](https://github.com/PromInc/organic-search-analytics/wiki/Installation)
 
-## Upgrading
+## Upgrading Organic Search Analytics
 Typically upgrading between versions is as simple as replacing the code on your local webserver with the updated code from the repository.  Note: Do not delete/replace the **config** directory as that holds important information specific to your installation.
 
 At times, there are some special considerations that need to be accounted for when upgrading between versions however.  In those instances, information regarding how to do that upgrade process can be found here:
