@@ -6,7 +6,7 @@ This table describes what parameters are available to be set:
 
 
 |Parameter|Req.|Format|Search Engine|Notes|
-|---------|--------|------|-------------|-----|
+|---------|----|------|-------------|-----|
 |type|Yes|string|All|**Google**: googleSearchAnalytics<br>**Bing**: bingSearchKeywords|
 |domain|Yes|string|All|Must match exactly to how it appears in Google Search Console and/or Bing Webmaster Tools.|
 |date|Yes|yyyy-mm-dd|All|**Google**: The date specified is the date for which data will be captured.<br>**Bing**: The date is irrelevant as Bing pulls back all available data for multiple dates regardless of the date specified.  A properly formatted date is still required however.|
