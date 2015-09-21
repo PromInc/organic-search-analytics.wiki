@@ -8,6 +8,11 @@ Welcome to the organic-search-analytics wiki!
 If you want to break out of the GUI and utilize this tool to integrate into custom solutions, there are some options that can be set to make this possible.
 * [Data Capture Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Data-Capture-Parameters)
 
-## More Information
+## Upgrading
+Typically upgrading between versions is as simple as replacing the code on your local webserver with the updated code from the repository.  Note: Do not delete/replace the **config** directory as that holds important information specific to your installation.
+
+At times, there are some special considerations that need to be accounted for when upgrading between versions however.  In those instances, information regarding how to do that upgrade process can be found here:
 * [Upgrading between versions](https://github.com/PromInc/organic-search-analytics/wiki/Upgrading-between-Versions)
+
+## More Information
 * [Roadmap](https://github.com/PromInc/organic-search-analytics/wiki/Roadmap)
