@@ -7,6 +7,7 @@ Welcome to the organic-search-analytics wiki!
 ## Programmatic Access to Data
 If you want to break out of the GUI and utilize this tool to integrate into custom solutions, there are some options that can be set to make this possible.
 * [Data Capture Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Data-Capture-Parameters)
+* [Report Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Report-Parameters)
 
 ## Upgrading
 Typically upgrading between versions is as simple as replacing the code on your local webserver with the updated code from the repository.  Note: Do not delete/replace the **config** directory as that holds important information specific to your installation.
