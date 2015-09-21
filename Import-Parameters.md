@@ -5,7 +5,7 @@ To initiate the data capture from Google Search Console or Bing Webmaster Tools,
 This table describes what parameters are available to be set:
 
 
-|Parameter|Required|Format|Search Engine|Notes|
+|Parameter|Req.|Format|Search Engine|Notes|
 |---------|--------|------|-------------|-----|
 |type|Yes|string|All|**Google**: googleSearchAnalytics<br>**Bing**: bingSearchKeywords|
 |domain|Yes|string|All|Must match exactly to how it appears in Google Search Console and/or Bing Webmaster Tools.|
