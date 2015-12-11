@@ -20,6 +20,7 @@ If you want to break out of the GUI and utilize this tool to integrate into cust
 * [Report Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Report-Parameters)
 
 ## Data Captured
-[Data Captured from Google Search Console](https://github.com/PromInc/organic-search-analytics/wiki/Data-Captured-from-Google-Search-Console)
+* [Data Captured from Google Search Console](https://github.com/PromInc/organic-search-analytics/wiki/Data-Captured-from-Google-Search-Console)
+
 ## More Information
 * [Roadmap](https://github.com/PromInc/organic-search-analytics/wiki/Roadmap)
