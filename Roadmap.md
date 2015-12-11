@@ -8,6 +8,7 @@ This list is the roadmap of features (in no particular order) that are slated to
 * Enhanced reporting
   * Graphs, charts, etc.
   * Export to CSV
+  * Comparison to prior dates
 * Report quick links
   * ~~Allow saving of reports to quick links to get back to common reports~~ (ver 2.2.0)
 * SEO Change Tracker
