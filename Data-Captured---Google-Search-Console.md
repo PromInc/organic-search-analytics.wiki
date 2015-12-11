@@ -33,5 +33,7 @@ If you are trying to compare data from Google Search Console (directly or via th
 
 ## Other References
 [Search Analytics: Query](https://developers.google.com/webmaster-tools/v3/searchanalytics/query)
+
 [Google Webmaster Tools API Explorer V3](https://developers.google.com/apis-explorer/#p/webmasters/v3/webmasters.searchanalytics.query)
+
 [API Access Limitations](https://developers.google.com/webmaster-tools/v3/limits)
