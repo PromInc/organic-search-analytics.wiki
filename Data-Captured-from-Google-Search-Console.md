@@ -31,6 +31,9 @@ Google discusses further [data comparison discrepancies in this article](https:/
 
 If you are trying to compare data from Google Search Console (directly or via this tool) to Google Analytics the data will not be an apple to apples comparison.  [Here is Google's own John Mueller discussing that the data is captured differently](http://www.youtube.com/watch?v=tn-RE-n6kGs&t=20m3s).
 
+On December 14th, 2015 Google made an update on how they log data that may show increases in the Google Search Console report for the total number of clicks and impressions.  It is not clear if this will affect the API as well - the method that the **Organic Search Analytics** tool captures data from Google.
+[Source](https://support.google.com/webmasters/answer/6211453#search_analytics)
+
 ## Other References
 [Search Analytics: Query](https://developers.google.com/webmaster-tools/v3/searchanalytics/query)
 
