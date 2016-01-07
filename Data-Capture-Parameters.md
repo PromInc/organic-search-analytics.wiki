@@ -15,5 +15,5 @@ This table describes what parameters are available to be set:
 |dimensions|No|string|Google|Comma (,) separate multiple values.|
 |filters|No|string|Google|Pipe (&#124;) separate multiple filters with comma (,) separated settings in the order of **dimension** (required), **expression** (required), **operator** (optional, defaults to ***contains***).|
 |aggregation_type|No|string|Google|Not set by default.|
-
+|search_type|No|string|Google|Comma (,) separate multiple values.<br>**Options**:<br>- web<br>- image<br>- video<br><br>*Added in version 2.3.2*|
 For more information regarding the various parameters allowed by the Google Search Analytics API, read the [Google Help documentation](https://support.google.com/webmasters/answer/6155685).
