@@ -77,6 +77,7 @@ Cell C1 is the total count of impressions for that data set, and cell D1 is the 
 There are several ways you can access your data within **Organic Search Analytics** to make this comparison.
 
 ### Reporting Tool
+*Note*Requires version 2.3.2
 - Open your installation of **Organic Search Analytics** in a web browser and choose **Reports**
 - Select the **Domain** to the same Domain used in the Google API Explorer sample
 - Set **Search Type** to **WEB**
@@ -84,7 +85,7 @@ There are several ways you can access your data within **Organic Search Analytic
 - Set the **Date Start** and **Date End** to the same date used in the Google API Explorer sample
 - Set **Group By** to **Query**
 - Click **Generate Report**
-Looking at the totals table you will find the numbers that accurately total up all of the rows for that report query.  (Requires a future release)
+Looking at the totals table you will find the numbers that accurately total up all of the rows for that report query.
 
 ### Database
 Using a tool such as PHP MyAdmin or MySQL Workbench where you can perform a direct query against your database, run the following query:
@@ -100,7 +101,7 @@ The above two methods were looking at the data that had already been captured to
 
 - Visit the following URL.  A large amount of text will be returned from this request.  *NOTE*: You'll need to change the URL path to your installation of **Organic Search Analytics** as well as the **domain** you are using for this comparison.
   - `http://localhost/organic-search-analytics/data-capture-run.php?type=googleSearchAnalytics&domain=www.example.com&date=2015-12-30&mode=return&search_type=web`
-  - *Note* This requires a future release
+  - *Note* Requires version 2.3.2
 - Press **Ctrl + A** to select all of the text
 - Press **Ctrl + C** to copy the text
 - Open Notepad++
@@ -138,7 +139,3 @@ The above two methods were looking at the data that had already been captured to
 - Select cell D1 and enter the following formula: `=sumif(A:A,"clicks",B:B)`
 
 Cell C1 is the total count of impressions for that data set, and cell D1 is the total count of clicks for that data set.
-
-
-
-
