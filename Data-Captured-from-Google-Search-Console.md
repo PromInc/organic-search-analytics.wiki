@@ -34,6 +34,9 @@ If you are trying to compare data from Google Search Console (directly or via th
 On December 14th, 2015 Google made an update on how they log data that may show increases in the Google Search Console report for the total number of clicks and impressions.  It is not clear if this will affect the API as well - the method that the **Organic Search Analytics** tool captures data from Google.
 [Source](https://support.google.com/webmasters/answer/6211453#search_analytics)
 
+## Data Validation
+This wiki article explains the steps that can optionally be taken if you would like to validate the data that **Organic Search Analytics** captures in comparison to the data that Google provides.  [[Validating Data Provided by Google|Validating-Data-provided-by-Google]]
+
 ## Other References
 [Search Analytics: Query](https://developers.google.com/webmaster-tools/v3/searchanalytics/query)
 
