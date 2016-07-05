@@ -11,24 +11,27 @@ Other than that, it's copying files from this repository by downloading the code
   1. Go to the [Google Developers Console](https://console.developers.google.com/project).
   2. Click the **Create Project** button
   3. Enter a name for this API access project, **organic-search-analytics** is suggested, and click the **Create** button
-  4. Once the creation is complete, in the left hand navigation choose **APIs & auth -> APIs**
+  4. Once the creation is complete, the resulting page should allow you to search for APIs that you wish to have access to.  The left hand menu should be labeled **API Manager** and you should be on the **Overview** pages.  If this page isn't shown, from the hamburger menu in the top left choose **API Manager**.
   5. In the search box, search for **Google Search Console API** and select the option named as such in the search results.
-  6. Click the **Enable API** button
-  7. In the left hand navigation, choose **APIs & auth -> Credentials**.
-  8. Click **Add credentials** and choose **OAuth 2.0 client ID**.
-  9. Click the **Configure consent screen** button.
-  10. Enter **Organic Search Analytics** (or any other name you prefer) in the **Product Name** field and click **Save**.
-  11. Choose **Web application** and click the **Create** button.  Close the popup with your email and secret key.
-  12. Click the **Add credentials** button and choose **Service account**.
-  13. Choose **P12** and click the **Create** button.  Click the **Ok** button to close the popup.
-  14. A file should have downloaed automatically - copy that file to your webserver to the **/config** directory.
-  15. Copy the **Email address** from the **Service accounts** section and keep this handy - it's needed for a later step.
+  6. Click the **Enable** button
+  7. In the left hand navigation, choose **Credentials**.
+  8. Choose the **oAuth consent screen** tab across the top.
+  9. Enter a product name - I suggest **Organic Search Analytics**.
+  10. Click **Save**.
+  11. Choose the **Credentials** tab across the top.
+  12. Click **Create credentials** and choose **OAuth client ID**.
+  13. Choose **Web application**.  Enter a name - I suggest **Organic Search Analytics**.  Click **Create**.  Close the popup that displays.
+  14. Click the **Create credentials** button and choose **Service account key**.
+  15. For **Service account** choose **App Engine default service account**.
+  16. Choose **P12** and click the **Create** button.  Click the **Ok** button to close the popup.
+  17. A file should have downloaded automatically - copy that file to your webserver to the **/config** directory.
+  18. Copy the **Email address** from the **Service accounts** section and keep this handy - it's needed for a later step.
 7. [Grant access to Google Search Console](http://promincproductions.com/blog/google-api-access-google-search-analytics-from-google-search-console/).
   1. Log into [Google Search Console](https://www.google.com/webmasters/)
   2. For each site you wish to access data from, choose **Manage property -> Add or remove users**.
   3. Click **ADD A NEW USER**
-  4. Enter the email address from ste 6.xv in the **User email** field.
-  5. Set the **Permision** dropdown to **Full**.
+  4. Enter the email address from step 6.xv in the **User email** field.
+  5. Set the **Permission** dropdown to **Full**.
   6. Click the **Add** button.
   7. To grant access to other sites, click **Search Console** in the top left and repeat steps iii through vi, using the same email address in each step.
 8. Set configuration.  Access the site on your web server and choose **Settings -> Create Configuration File**.  Fill in the following fields and click **Save Configuration**.
