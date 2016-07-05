@@ -2,7 +2,7 @@ For those of you familiar with setting up a webserver and/or website, this might
 
 Other than that, it's copying files from this repository by downloading the code and configuring the API access to Google and Bing.  That in it self can be a bit daunting, but I assure you that if you follow the below instructions you'll be up and running without issues soon!
 
-1. Setup a hosting environemnt.  PHP (5.4.1+) and MySQL are required.  This program can be run on a local machine - using [XAMPP](https://www.apachefriends.org/index.html) or [MAMP](https://www.mamp.info/en/) works great for this configuration.
+1. Setup a hosting environment.  PHP (5.4.1+) and MySQL are required.  This program can be run on a local machine - using [XAMPP](https://www.apachefriends.org/index.html) or [MAMP](https://www.mamp.info/en/) works great for this configuration.
 2. Copy the repository to the new hosting environment.
 3. Within the new directory, create a directory named `config`.
 4. Add a MySQL Database.  Any database name can be used, though **organic-search-analytics** is suggested.
