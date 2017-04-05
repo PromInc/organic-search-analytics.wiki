@@ -16,9 +16,13 @@ This list is the roadmap of features (in no particular order) that are slated to
 * Site grouping
   * Ability to identify a group of sites in configuration that can be used for reporting, etc.
   * Example: A site owner may have multiple versions of a site tracked in Google Search Console - http vs https, www vs non-www, etc.  Group these together to identify that they are the same website.
-* Additional data capture from Google Search Console
+* Additional data captured from Google Search Console
   * Capture other data from Google Search Console
-  * Example: pages reporting, index pages, sitemap information, etc.
+  * Examples:
+    * Pages from Search Analtyics (ver 2.5.0)
+    * Index Status
+    * Crawl Stats
+    * sitemap information
 * Version checking
   * ~~Check version and alert if update is available~~ (ver 2.0.0?)
 * Create keyword groups (including branded)
