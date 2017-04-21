@@ -16,6 +16,7 @@ At times, there are some special considerations that need to be accounted for wh
 
 ## Programmatic Access to Data
 If you want to break out of the GUI and utilize this tool to integrate into custom solutions, there are some options that can be set to make this possible.
+* [CRON](https://github.com/PromInc/organic-search-analytics/wiki/CRON)
 * [Data Capture Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Data-Capture-Parameters)
 * [Report Parameters](https://github.com/PromInc/organic-search-analytics/wiki/Report-Parameters)
 
