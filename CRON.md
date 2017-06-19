@@ -12,13 +12,13 @@ A list of what parameters can be passed in can be found at this article:
 
 ## Example Scripts
 ### Linux
-> 0 1 * * * /path/to/osa/installation/data-capture-run.php googleSearchAnalytics http://yourdomain.com/ `date --date='4 days ago' '+\%Y-\%m-\%d'`
+> 0 1 * * * /path/to/osa/installation/data-capture-run.php googleSearchAnalytics http://yourdomain.com/ \`date --date='4 days ago' '+\\%Y-\\%m-\\%d'\`
 
 ### Linux (multiple domains)
-> 0 1 * * * for DOMAIN in http://yourdomain.com/ https://www.example.com; do /path/to/osa/installation/data-capture-run.php googleSearchAnalytics $DOMAIN `date --date='4 days ago' '+\%Y-\%m-\%d'`; done;
+> 0 1 * * * for DOMAIN in http://yourdomain.com/ https://www.example.com; do /path/to/osa/installation/data-capture-run.php googleSearchAnalytics $DOMAIN \`date --date='4 days ago' '+\\%Y-\\%m-\\%d'\`; done;
 
 ### OSX
-> 0 1 * * * /path/to/osa/installation/data-capture-run.php googleSearchAnalytics 'http://yourdomain.com/' `date -v -4d '+%Y-%m-%d'`
+> 0 1 * * * /path/to/osa/installation/data-capture-run.php googleSearchAnalytics 'http://yourdomain.com/' \`date -v -4d '+%Y-%m-%d'\`
 
 ## CRON Resources
 * CRON time format information: [Cron - Wikipedia](https://en.wikipedia.org/wiki/Cron#Overview)
